@@ -1341,13 +1341,6 @@
     },
     {
       "keyword": "animals",
-      "title": "Blue's Clues - Full Series",
-      "video_url": "https://archive.org/download/blues-clues-s-03-e-59-blues-big-musical-movie/blues-clues-s-03-e-59-blues-big-musical-movie.mp4",
-      "thumbnail": "https://archive.org/services/img/blues-clues-s-03-e-59-blues-big-musical-movie",
-      "engine": "INTERNET-ARCHIVE"
-    },
-    {
-      "keyword": "animals",
       "title": "Jungle Book",
       "video_url": "https://archive.org/download/JungleBook/JungleBook.mp4",
       "thumbnail": "https://archive.org/services/img/JungleBook",
@@ -1365,6 +1358,13 @@
       "title": "Nazi Concentration Camps",
       "video_url": "https://archive.org/download/nazi_concentration_camps/nazi_concentration_camps.mp4",
       "thumbnail": "https://archive.org/services/img/nazi_concentration_camps",
+      "engine": "INTERNET-ARCHIVE"
+    },
+    {
+      "keyword": "animals",
+      "title": "The Child Molester (1964)",
+      "video_url": "https://archive.org/download/CHILD/CHILD.mp4",
+      "thumbnail": "https://archive.org/services/img/CHILD",
       "engine": "INTERNET-ARCHIVE"
     },
     {
