@@ -1341,16 +1341,16 @@
     },
     {
       "keyword": "animals",
-      "title": "Jungle Book",
-      "video_url": "https://archive.org/download/JungleBook/JungleBook.mp4",
-      "thumbnail": "https://archive.org/services/img/JungleBook",
+      "title": "Duck and Cover",
+      "video_url": "https://archive.org/download/DuckandC1951/DuckandC1951.mp4",
+      "thumbnail": "https://archive.org/services/img/DuckandC1951",
       "engine": "INTERNET-ARCHIVE"
     },
     {
       "keyword": "animals",
-      "title": "Duck and Cover",
-      "video_url": "https://archive.org/download/DuckandC1951/DuckandC1951.mp4",
-      "thumbnail": "https://archive.org/services/img/DuckandC1951",
+      "title": "Jungle Book",
+      "video_url": "https://archive.org/download/JungleBook/JungleBook.mp4",
+      "thumbnail": "https://archive.org/services/img/JungleBook",
       "engine": "INTERNET-ARCHIVE"
     },
     {
